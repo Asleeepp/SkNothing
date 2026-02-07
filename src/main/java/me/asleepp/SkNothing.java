@@ -12,6 +12,11 @@ public class SkNothing extends JavaPlugin {
 
     @Override
     public void onEnable() {
+        getLogger().info("");
+        getLogger().warning("Please note that the only intention of this plugin is to unregister every syntax from Skript.");
+        getLogger().warning("If you have accidentally installed this (somehow), please uninstall this plugin.");
+        getLogger().info("");
+
         try {
             int skriptElements = 0;
             SyntaxRegistry skriptRegistry = getActualRegistry(Skript.instance().syntaxRegistry());
