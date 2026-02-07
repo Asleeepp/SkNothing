@@ -1,0 +1,13 @@
+[versions]
+paper-api = "1.21.11-R0.1-SNAPSHOT"
+shadow = "9.2.2"
+run-paper = "2.3.0"
+skript = "2.14.1"
+
+[libraries]
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper-api" }
+skript = { group = "com.github.SkriptLang", name = "Skript", version.ref = "skript" }
+
+[plugins]
+run-paper = { id = "xyz.jpenilla.run-paper", version.ref = "run-paper" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }

@@ -1,0 +1,11 @@
+name: SkNothing
+main: me.asleepp.SkNothing
+version: '${version}'
+api-version: 1.21.11
+authors: [ "Asleepp" ]
+
+dependencies:
+  server:
+    Skript:
+      load: BEFORE
+      required: true
